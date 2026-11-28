@@ -1,45 +1,116 @@
+
 <!DOCTYPE html>
-<html lang="es">    
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">        <title>LUNE</title>
-    <title>agenda - LUNE</title>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda - LUNE Spa</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
 <main class="phone-container">
+
     <header>
         <h1 class="logo-title">LUNE</h1>
 
-        <nav class="navbar">
+        <nav class="nav-bar">
             <a href="index.html" class="nav-btn">NOSOTRAS</a>
             <a href="agenda.html" class="nav-btn active">AGENDAR</a>
-            <a href="feedback.html" class="nav-btn">¿COMO MEJORAMOS?</a>
+            <a href="feedback.html" class="nav-btn">¿CÓMO MEJORAMOS?</a>
         </nav>
     </header>
 
-    <section class="cards-container">
+    <!-- SELECCIÓN DE SEDE -->
 
-        <div class="sede-card">
-            <h3>CC SantaFe</h3>
-            <p>Local A528 frente a Pepeganga</p>
-            <p>Horario: 8AM - 8PM</p>
+    <section class="agenda-heading">
+        <h2>AGENDA TU CITA</h2>
 
-            <a href="reserva.html" class="small.btn">
-                RESERVAR
-            </a>
-        </div>
-
-        <div class="sede-card">
-            <h3>Cra 10 #185c - 90</h3>
-            <p>2 casas bajando despues de Mc Donalds</p>
-            <p>Horario: 8AM - 8PM</p>
-
-            <a href="reserva.html" class="small.btn">
-                RESERVAR
-            </a>
-        </div>        
+        <p>
+            Selecciona la sede y la fecha que prefieras
+            para disfrutar de nuestros servicios.
+        </p>
     </section>
+
+    <section class="cards-container agenda-sedes">
+
+        <article class="sede-card">
+            <span class="service-number">01</span>
+
+            <h3>Centro Comercial Santa Fe</h3>
+
+            <p>Local A528, frente a Pepeganga.</p>
+
+            <p><strong>Horario:</strong> 8:00 AM - 8:00 PM</p>
+        </article>
+
+        <article class="sede-card">
+            <span class="service-number">02</span>
+
+            <h3>Sede Carrera 10</h3>
+
+            <p>Cra. 10 #185C-90, dos casas bajando después de McDonald's.</p>
+
+            <p><strong>Horario:</strong> 8:00 AM - 8:00 PM</p>
+        </article>
+
+    </section>
+
+    <!-- SELECCIÓN DE FECHA -->
+
+    <section class="agenda-form">
+
+        <h2>SELECCIONA TU CITA</h2>
+
+        <p class="agenda-description">
+            Elige dónde deseas atenderte y selecciona
+            el día de tu preferencia.
+        </p>
+
+        <form action="reserva.html" method="GET">
+
+            <div class="input-group">
+                <label for="sede">Selecciona una sede</label>
+
+                <select id="sede" name="sede" required>
+                    <option value="">Elige una sede</option>
+                    <option value="Centro Comercial Santa Fe">
+                        Centro Comercial Santa Fe
+                    </option>
+                    <option value="Sede Carrera 10">
+                        Sede Carrera 10
+                    </option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="fecha">Fecha de tu cita</label>
+
+                <input
+                    type="date"
+                    id="fecha"
+                    name="fecha"
+                    required
+                >
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" class="primary-btn">
+                    CONTINUAR
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <footer class="site-footer">
+        <h2>LUNE</h2>
+        <p>Un espacio para consentirte.</p>
+    </footer>
+
 </main>
+
 </body>
 </html>

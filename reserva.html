@@ -1,13 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">        <title>LUNE</title>
-    <title>reserva - LUNE</title>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva - LUNE</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
 <main class="phone-container">
+
     <header>
         <h1 class="logo-title">LUNE</h1>
 
@@ -19,39 +22,45 @@
     </header>
 
     <section class="form-container">
+
         <h2>AGENDAR</h2>
 
-        <form>
+        <form action="espera.html" method="GET">
 
             <div class="input-group">
                 <label>Nombre Completo</label>
-                <input type="text">
+                <input type="text" name="nombre" required>
             </div>
 
             <div class="input-group">
                 <label>Celular</label>
-                <input type="text">
+                <input type="tel" name="celular" required>
             </div>
 
             <div class="input-group">
                 <label>Servicio</label>
-                <input type="text">
+                <input type="text" name="servicio" required>
             </div>
 
             <div class="input-group">
-                <label>DD/MM/AA</label>
-                <input type="date">
+                <label>Sede</label>
+                <input type="text" id="sede" name="sede" readonly>
+            </div>
+
+            <div class="input-group">
+                <label>Fecha</label>
+                <input type="date" id="fecha" name="fecha" readonly>
             </div>
 
             <div class="input-group">
                 <label>Hora AM - PM</label>
-                <input type="time">
+                <input type="time" name="hora" required>
             </div>
 
             <div class="btn-container">
-                <a href="espera.html" class="primary-btn">
+                <button type="submit" class="primary-btn">
                     RESERVAR
-                </a>
+                </button>
             </div>
 
         </form>
@@ -59,6 +68,16 @@
     </section>
 
 </main>
+
+<script>
+    const parametros = new URLSearchParams(window.location.search);
+
+    document.getElementById("sede").value =
+        parametros.get("sede") || "";
+
+    document.getElementById("fecha").value =
+        parametros.get("fecha") || "";
+</script>
 
 </body>
 </html>
