@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horarios - LUNE Spa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<main class="phone-container">
+
+    <header>
+        <h1 class="logo-title">LUNE</h1>
+
+        <nav class="nav-bar">
+            <a href="index.html" class="nav-btn">NOSOTRAS</a>
+            <a href="agenda.html" class="nav-btn active">AGENDAR</a>
+            <a href="feedback.html" class="nav-btn">¿CÓMO MEJORAMOS?</a>
+        </nav>
+    </header>
+
+    <section class="agenda-form horarios-container">
+
+        <h2>SELECCIONA TU HORARIO</h2>
+
+        <p class="agenda-description">
+            Elige la hora que mejor se adapte a tu disponibilidad.
+        </p>
+
+        <div class="resumen-cita">
+            <p><strong>Sede:</strong> <span id="sedeTexto"></span></p>
+            <p><strong>Fecha:</strong> <span id="fechaTexto"></span></p>
+        </div>
+
+        <form action="reserva.html" method="GET" id="formHorarios">
+
+            <input type="hidden" name="sede" id="sede">
+            <input type="hidden" name="fecha" id="fecha">
+
+            <div class="horarios-grid">
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="08:00" required>
+                    <span>08:00 AM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="09:00">
+                    <span>09:00 AM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="10:00">
+                    <span>10:00 AM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="11:00">
+                    <span>11:00 AM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="12:00">
+                    <span>12:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="13:00">
+                    <span>01:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="14:00">
+                    <span>02:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="15:00">
+                    <span>03:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="16:00">
+                    <span>04:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="17:00">
+                    <span>05:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="18:00">
+                    <span>06:00 PM</span>
+                </label>
+
+                <label class="horario-option">
+                    <input type="radio" name="hora" value="19:00">
+                    <span>07:00 PM</span>
+                </label>
+
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" class="primary-btn">
+                    CONTINUAR
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <footer class="site-footer">
+        <h2>LUNE</h2>
+        <p>Un espacio para consentirte.</p>
+    </footer>
+
+</main>
+
+<script>
+    const parametros = new URLSearchParams(window.location.search);
+
+    const sede = parametros.get("sede");
+    const fecha = parametros.get("fecha");
+
+    if (!sede || !fecha) {
+        alert("Primero debes seleccionar una sede y una fecha.");
+        window.location.href = "agenda.html";
+    } else {
+        document.getElementById("sede").value = sede;
+        document.getElementById("fecha").value = fecha;
+
+        document.getElementById("sedeTexto").textContent = sede;
+        document.getElementById("fechaTexto").textContent = fecha;
+    }
+</script>
+
+</body>
+</html>
+

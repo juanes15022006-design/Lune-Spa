@@ -53,8 +53,8 @@
             </div>
 
             <div class="input-group">
-                <label>Hora AM - PM</label>
-                <input type="time" name="hora" required>
+                <label for="hora">Hora seleccionada</label>
+                <input type="time" id="hora" name="hora" readonly required>
             </div>
 
             <div class="btn-container">
@@ -70,13 +70,16 @@
 </main>
 
 <script>
-    const parametros = new URLSearchParams(window.location.search);
+const parametros = new URLSearchParams(window.location.search);
 
-    document.getElementById("sede").value =
-        parametros.get("sede") || "";
+document.getElementById("sede").value =
+    parametros.get("sede") || "";
 
-    document.getElementById("fecha").value =
-        parametros.get("fecha") || "";
+document.getElementById("fecha").value =
+    parametros.get("fecha") || "";
+
+document.getElementById("hora").value =
+    parametros.get("hora") || "";
 </script>
 
 </body>
