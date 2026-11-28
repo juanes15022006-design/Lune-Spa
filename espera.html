@@ -1,20 +1,77 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <head>
+<head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">        <title>LUNE</title>
-    <title>Te esperamos - LUNE</title>    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación - LUNE</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
     <main class="success screen">
-        <h1>Perfecto, te esperamos💅</h1>
+
+        <h1>¡Perfecto, te esperamos! 💅</h1>
+
+        <p style="text-align: center;">
+    Tu solicitud de reserva ha sido registrada.
+</p>
+
+        <section class="form-container">
+            <h2>RESUMEN DE TU CITA</h2>
+
+            <div class="input-group">
+                <label>Nombre</label>
+                <p id="nombre"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Servicio</label>
+                <p id="servicio"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Sede</label>
+                <p id="sede"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Fecha</label>
+                <p id="fecha"></p>
+            </div>
+
+            <div class="input-group">
+                <label>Hora</label>
+                <p id="hora"></p>
+            </div>
+        </section>
 
         <div class="btn-container">
-        <a href="index.html" class="primary-btn">
-            VOLVER AL INICIO
-        </a>
+            <a href="index.html" class="primary-btn">
+                VOLVER AL INICIO
+            </a>
         </div>
+
     </main>
+
+    <script>
+        const parametros = new URLSearchParams(window.location.search);
+
+        document.getElementById("nombre").textContent =
+            parametros.get("nombre") || "No registrado";
+
+        document.getElementById("servicio").textContent =
+            parametros.get("servicio") || "No registrado";
+
+        document.getElementById("sede").textContent =
+            parametros.get("sede") || "No registrada";
+
+        document.getElementById("fecha").textContent =
+            parametros.get("fecha") || "No registrada";
+
+        document.getElementById("hora").textContent =
+            parametros.get("hora") || "No registrada";
+    </script>
+
 </body>
 </html>
