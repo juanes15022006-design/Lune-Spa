@@ -163,8 +163,8 @@ body{
     .logo-title{
         font-size: 48px;
     }
-    .navbar{
-        flex-direction: column;
+    .nav-bar{
+    flex-direction: column;
     }
 
     .content-box,
@@ -197,7 +197,7 @@ body{
 
     display: grid;
 
-    grid-template-columns:repeat(auto fit, minmax(320px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     
     gap: 30px;
 }
@@ -313,4 +313,62 @@ form{
     gap:40px;
 
     text-align:center;
+}
+/* TITULO NUESTROS SERVICIOS */
+
+.services-heading {
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto 30px;
+    padding: 0 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-heading h2 {
+    text-align: center;
+    width: 100%;
+    font-size: 32px;
+    color: var(--negro);
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.services-heading p {
+    text-align: center;
+    width: 100%;
+    font-size: 15px;
+    color: #555;
+    line-height: 1.7;
+}
+/* FOOTER LUNE */
+
+.site-footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: #EEEEEE;
+    color: var(--negro);
+}
+
+.site-footer h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.site-footer p {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
 }
