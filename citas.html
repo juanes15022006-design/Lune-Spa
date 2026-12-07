@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citas registradas - LUNE Spa</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .citas-container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .cita-card {
+            background: #D9D9D9;
+            padding: 18px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            color: #1E1E1E;
+        }
+
+        .cita-card p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        .sin-citas {
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="phone-container">
+
+    <header>
+        <h1 class="logo-title">LUNE</h1>
+
+        <nav class="nav-bar">
+            <a href="index.html" class="nav-btn">NOSOTRAS</a>
+            <a href="agenda.html" class="nav-btn active">AGENDAR</a>
+            <a href="feedback.html" class="nav-btn">¿CÓMO MEJORAMOS?</a>
+        </nav>
+    </header>
+
+    <section class="citas-container">
+
+        <h2>RESERVAS REGISTRADAS</h2>
+
+        <p>Consulta las citas que han sido registradas en LUNE.</p>
+
+        <div id="listaCitas"></div>
+
+        <div class="btn-container">
+            <a href="index.html" class="primary-btn">
+                VOLVER AL INICIO
+            </a>
+        </div>
+
+    </section>
+
+    <footer class="site-footer">
+        <h2>LUNE</h2>
+        <p>Un espacio para consentirte.</p>
+    </footer>
+
+</main>
+
+<script src="js/models.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
